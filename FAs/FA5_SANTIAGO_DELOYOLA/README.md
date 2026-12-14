@@ -10,6 +10,6 @@ This repository contains my Python implementation and written report for Princip
 
 ## Repository Files
 - `README.md`
-- `APM1220_FA5_PCA.pdf`
+- `FA5_Santiago_Deloyola.pdf`
 - `world-happiness-report-2021.csv`
-- `PCA_analysis.ipynb`
+- `FA5_Santiago_Deloyola.ipynb`
